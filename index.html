@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>坦克大战 - 双人对战</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎮 坦克大战 - 双人对战</h1>
+
+        <div class="game-info">
+            <div class="player-info player1">
+                <span class="tank-icon">🟦</span>
+                <div>
+                    <strong>玩家 1</strong>
+                    <div class="controls">WASD 移动 · 空格射击</div>
+                </div>
+                <span class="score" id="score1">0</span>
+            </div>
+
+            <div class="vs">VS</div>
+
+            <div class="player-info player2">
+                <span class="tank-icon">🟥</span>
+                <div>
+                    <strong>玩家 2</strong>
+                    <div class="controls">方向键移动 · 回车射击</div>
+                </div>
+                <span class="score" id="score2">0</span>
+            </div>
+        </div>
+
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas" width="800" height="600"></canvas>
+            <div id="message" class="message hidden">
+                <div id="messageText"></div>
+                <button id="restartBtn">再来一局</button>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>先赢得 5 局的玩家获胜！</p>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
